@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Contador de pasos</string>
+    <string name="sensor_ready">Mueve el telefono para comenzar a contar pasos. Si usas emulador, abre Controles extendidos, Sensores virtuales y mueve los ejes X, Y, Z.</string>
+    <string name="sensor_not_available">No se encontro acelerometro en este dispositivo</string>
+</resources>
